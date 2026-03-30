@@ -1,0 +1,6 @@
+path: C:/Users/Mohmad/Downloads/PROJECT_FOLDER/data_set_yolo
+train: images/train
+val: images/val
+
+names:
+  0: deforestation

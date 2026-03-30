@@ -1,0 +1,10 @@
+PROJECT_FOLDER.zip
+*.zip
+*.npy
+*.pt
+*.cache
+data_set_yolo/images/
+data_set_yolo/manual_test_results/
+data_set_yolo/manual_test_results_gpu/
+data_set_yolo/runs/
+runs/
